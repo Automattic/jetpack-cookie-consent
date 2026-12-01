@@ -25,7 +25,7 @@ class Cookie_Consent {
 	 *
 	 * @var string
 	 */
-	const PACKAGE_VERSION = '0.2.2';
+	const PACKAGE_VERSION = '0.2.3-alpha';
 
 	/**
 	 * CCPA page ID option name.
